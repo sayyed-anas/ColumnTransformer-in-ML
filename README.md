@@ -6,7 +6,7 @@ This repository demonstrates how to use **ColumnTransformer** to preprocess data
 
 ---
 
-## 🚀 Why ColumnTransformer?
+## Why ColumnTransformer?
 
 In real-world datasets:
 
@@ -18,7 +18,7 @@ Instead of preprocessing columns manually, **ColumnTransformer automates this pr
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 ├── ColumnTransformer.ipynb - Main file of Column Transformer Code.
